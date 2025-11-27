@@ -8,6 +8,8 @@ midoriの設定をいじる場合は、midori.settingをいじればいいです
 
 ## minMathematicalFuncLength
 
+## number
+
 ## abs
 
 ## der
@@ -28,8 +30,6 @@ midoriの設定をいじる場合は、midori.settingをいじればいいです
 
 ## mod
 
-## dot
-
 ## sqrt
 
 ## fact
@@ -47,3 +47,13 @@ midoriの設定をいじる場合は、midori.settingをいじればいいです
 ## le
 
 ## eq
+
+## VectorMath
+
+### dot
+
+### cross
+
+### wedge
+
+### length
