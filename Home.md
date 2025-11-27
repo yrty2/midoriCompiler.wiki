@@ -1,1 +1,3 @@
-Welcome to the midoriCompiler wiki!
+midoriは、数学言語をjavascriptへコンパイルするライブラリです。
+
+#使用方法
