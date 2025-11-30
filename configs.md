@@ -8,6 +8,8 @@ midoriの設定をいじる場合は、midori.settingをいじればいいです
 
 jsとして解釈できるreplaceの形式に置き換えますよという意味です。
 
+xarg,yargは左の引数、右の引数を意味します。
+
 # setting
 
 ## notation
