@@ -2,6 +2,12 @@ midoriの設定をいじる場合は、midori.settingをいじればいいです
 
 ここではmidori.settingの仕様を載せてます。
 
+ちなみに、四則演算記号などにrequire,replaceと書いていますが、
+
+これはmidoriをjsにコンパイルする際にmidori内でrequireと一致する構文を見つけたとき、
+
+jsとして解釈できるreplaceの形式に置き換えますよという意味です。
+
 # setting
 
 ## notation
