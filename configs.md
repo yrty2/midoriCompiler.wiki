@@ -19,6 +19,11 @@ mathematicalは、documentで述べた省略記法が有効な設定です。
 strictにすると、省略記法は使えなくなります。
 
 ## minMathematicalFuncLength
+minMathematicalFuncLengthは関数名の最小の長さです。
+
+デフォルトで2ですが、これはf(x)のような関数を使えないことを意味します。
+
+x*(x+1)のような式をx(x+1)として書くために、この制限があります。
 
 ## number
 type:Literal
